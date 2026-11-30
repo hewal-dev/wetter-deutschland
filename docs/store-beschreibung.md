@@ -11,7 +11,7 @@ Bei einer neuen Version: Version in `package/metadata.json` erhöhen, `./build.s
 
 
 **Name:** Wetter Deutschland
-**Kategorie:** die Kategorie für Plasma-6-Widgets (im Store z. B. „Plasma 6 Applets“ bzw. „Plasma 6 Widgets“ unter den Plasma-Erweiterungen)
+**Kategorie:** Plasma 6 Weather
 **Lizenz:** MIT
 **Link zum Quellcode:** https://github.com/hewal-dev/wetter-deutschland
 
