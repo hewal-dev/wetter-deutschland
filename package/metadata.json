@@ -1,0 +1,19 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Authors": [
+      { "Name": "Hewal" }
+    ],
+    "BugReportUrl": "https://github.com/hewal-dev/wetter-deutschland/issues",
+    "Category": "Environment and Weather",
+    "Description": "Colorful weather for Germany with free data from the German Weather Service (DWD): now, 48-hour and 10-day charts, official warnings",
+    "Description[de]": "Farbiges Wetter für Deutschland mit kostenlosen Daten des Deutschen Wetterdienstes: Jetzt, 48-Stunden- und 10-Tage-Verlauf, amtliche Warnungen",
+    "Icon": "weather-few-clouds",
+    "Id": "com.hewal.wetter",
+    "License": "MIT",
+    "Name": "Wetter Deutschland",
+    "Version": "1.0.0",
+    "Website": "https://github.com/hewal-dev/wetter-deutschland"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}
