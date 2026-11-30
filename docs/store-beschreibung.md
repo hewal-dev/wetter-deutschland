@@ -1,7 +1,17 @@
 # Texte für den KDE Store
 
+## Hochladen – Schritt für Schritt
+1. Auf store.kde.org anmelden, oben rechts auf das Profilbild → „Add Product“ (bzw. „Produkt hinzufügen“).
+2. Titel, Kategorie, Beschreibung (unten), Lizenz und Quellcode-Link eintragen.
+3. Bei „Logo“ oder „Gallery“ die drei Bilder aus `docs/screenshots/` hochladen (woche.png zuerst).
+4. Unter „Files“ die Datei `dist/wetter-deutschland-<version>.plasmoid` hochladen (vorher `./build.sh`).
+5. Speichern/Veröffentlichen. Nach kurzer Zeit erscheint das Widget in Plasma unter „Neue Widgets holen“.
+
+Bei einer neuen Version: Version in `package/metadata.json` erhöhen, `./build.sh`, auf GitHub ein Release anlegen und im Store unter „Files“ die neue Datei hochladen.
+
+
 **Name:** Wetter Deutschland
-**Kategorie:** Plasma 6 Extensions → Plasma Widgets (Plasmoids)
+**Kategorie:** die Kategorie für Plasma-6-Widgets (im Store z. B. „Plasma 6 Applets“ bzw. „Plasma 6 Widgets“ unter den Plasma-Erweiterungen)
 **Lizenz:** MIT
 **Link zum Quellcode:** https://github.com/hewal-dev/wetter-deutschland
 
