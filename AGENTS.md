@@ -23,6 +23,6 @@ Nach `./install.sh` übernimmt eine laufende Leiste geänderte QML-Dateien erst 
 
 ## Regeln
 - Leistenbelegung (Widgets hinzufügen/entfernen, Plasma neu starten) nur nach Rückfrage bei Hewal.
-- Sichtbare Texte auf Deutsch; Farben: Sonne gelb/orange, Regen blau, Schnee hellblau, Gewitter violett, Warnstufen wie DWD (gelb, orange, rot, violett).
+- Sichtbare Texte auf Deutsch; Farben: Sonne gelb/orange, Regen blau, Schnee weiß (Flocken mit dunklem Rand), Schneeregen blau + weiß, Gewitter violett, Warnstufen wie DWD (gelb, orange, rot, violett).
 - Kein Gitter im Verlaufsdiagramm; Orientierung über Tageslicht-Band, Tagestrenner und Frostlinie.
 - Karten nebeneinander: gleiche Höhe, Werte auf einer Linie.

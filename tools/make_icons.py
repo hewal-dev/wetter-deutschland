@@ -31,11 +31,14 @@ def moon(cx, cy, r):
 def drops(xs, y, color="#2f8fff"):
     return "".join(f'<path d="M{x},{y} q-3.5,6 0,8 q3.5,-2 0,-8 z" fill="{color}" stroke="{color}" stroke-width="1.5" stroke-linejoin="round" transform="rotate(15 {x} {y+4})"/>' for x in xs)
 
-def flake(x, y, r=4.5, color="#5aa9e6"):
+def flake(x, y, r=4.5, color="#ffffff", edge="#6f7d90"):
+    # Weiße Flocke mit dunklem Rand: hebt sich von Regen (blau) ab und bleibt auf heller wie dunkler Leiste sichtbar
+    arms = [(x - math.cos(i * math.pi / 3) * r, y - math.sin(i * math.pi / 3) * r,
+             x + math.cos(i * math.pi / 3) * r, y + math.sin(i * math.pi / 3) * r) for i in range(3)]
     s = []
-    for i in range(3):
-        a = i * math.pi / 3
-        s.append(f'<line x1="{x-math.cos(a)*r:.1f}" y1="{y-math.sin(a)*r:.1f}" x2="{x+math.cos(a)*r:.1f}" y2="{y+math.sin(a)*r:.1f}" stroke="{color}" stroke-width="2.2" stroke-linecap="round"/>')
+    for stroke, width in ((edge, 4.2), (color, 2.2)):
+        for x1, y1, x2, y2 in arms:
+            s.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{stroke}" stroke-width="{width}" stroke-linecap="round"/>')
     return "".join(s)
 
 def svg(body):
