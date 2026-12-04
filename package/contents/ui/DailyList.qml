@@ -145,7 +145,7 @@ Rectangle {
                     RowLayout {
                         Layout.preferredWidth: Kirigami.Units.gridUnit * 3
                         spacing: 2
-                        opacity: modelData.maxProb >= 20 ? 1 : 0.35
+                        opacity: modelData.maxProb >= 20 ? 1 : 0.75
 
                         Image {
                             Layout.preferredWidth: 12
@@ -156,7 +156,7 @@ Rectangle {
                         }
                         Label {
                             text: modelData.maxProb + " %"
-                            color: modelData.maxProb >= 50 ? (list.darkTheme ? "#6fb4ff" : "#1565c0") : Kirigami.Theme.textColor
+                            color: modelData.maxProb >= 20 ? (list.darkTheme ? "#6fb4ff" : "#1565c0") : Kirigami.Theme.textColor
                             font.bold: modelData.maxProb >= 50
                             font.pointSize: Kirigami.Theme.smallFont.pointSize
                         }
@@ -165,7 +165,7 @@ Rectangle {
                     RowLayout {
                         Layout.preferredWidth: Kirigami.Units.gridUnit * 2.8
                         spacing: 2
-                        opacity: modelData.sunshineMin >= 60 ? 1 : 0.35
+                        opacity: modelData.sunshineMin >= 60 ? 1 : 0.75
 
                         Image {
                             Layout.preferredWidth: 14
@@ -176,7 +176,7 @@ Rectangle {
                         }
                         Label {
                             text: W.fmtNum(modelData.sunshineMin / 60, 1) + " h"
-                            color: row.sunny ? (list.darkTheme ? "#ffc94a" : "#b26a00") : Kirigami.Theme.textColor
+                            color: row.sunny || modelData.sunshineMin >= 60 ? (list.darkTheme ? "#ffc94a" : "#b26a00") : Kirigami.Theme.textColor
                             font.bold: row.sunny
                             font.pointSize: Kirigami.Theme.smallFont.pointSize
                         }
