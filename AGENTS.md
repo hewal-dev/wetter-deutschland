@@ -22,6 +22,7 @@ QT_QPA_PLATFORMTHEME=kde QT_QPA_PLATFORM=offscreen qml6 tools/preview.qml -- /pf
 Nach `./install.sh` übernimmt eine laufende Leiste geänderte QML-Dateien erst nach Neuanmeldung oder Plasma-Neustart; zum Prüfen deshalb zuerst die Testansicht nutzen.
 
 ## Regeln
+- Neue Version veröffentlichen (GitHub-Release und KDE Store): Skill `wetter-widget-release` befolgen.
 - Leistenbelegung (Widgets hinzufügen/entfernen, Plasma neu starten) nur nach Rückfrage bei Hewal.
 - Sichtbare Texte auf Deutsch; Farben: Sonne gelb/orange, Regen blau, Schnee weiß (Flocken mit dunklem Rand), Schneeregen blau + weiß, Gewitter violett, Warnstufen wie DWD (gelb, orange, rot, violett).
 - Kein Gitter im Verlaufsdiagramm; Orientierung über Tageslicht-Band, Tagestrenner und Frostlinie.
