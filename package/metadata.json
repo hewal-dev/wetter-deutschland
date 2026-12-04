@@ -12,7 +12,7 @@
     "Id": "com.hewal.wetter",
     "License": "MIT",
     "Name": "Wetter Deutschland",
-    "Version": "1.0.0",
+    "Version": "1.0.1",
     "Website": "https://github.com/hewal-dev/wetter-deutschland"
   },
   "X-Plasma-API-Minimum-Version": "6.0"
